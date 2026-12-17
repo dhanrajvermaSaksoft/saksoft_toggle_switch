@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:toggle_switch/toggle_switch.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
@@ -80,7 +80,7 @@ class MyApp extends StatelessWidget {
                   inactiveFgColor: Colors.white,
                   totalSwitches: 2,
                   labels: ['YES', ''],
-                  icons: [null, FontAwesomeIcons.xmark],
+                  icons: [null, FaIcon(FontAwesomeIcons.xmark).icon],
                   onToggle: (index) {
                     print('switched to: $index');
                   },
@@ -102,7 +102,7 @@ class MyApp extends StatelessWidget {
                   inactiveFgColor: Colors.white,
                   totalSwitches: 2,
                   labels: ['Male', 'Female'],
-                  icons: [FontAwesomeIcons.mars, FontAwesomeIcons.venus],
+                  icons: [FaIcon(FontAwesomeIcons.mars).icon, FaIcon(FontAwesomeIcons.venus).icon],
                   activeBgColors: [
                     [Colors.blue],
                     [Colors.pink]
@@ -129,9 +129,9 @@ class MyApp extends StatelessWidget {
                   inactiveFgColor: Colors.white,
                   totalSwitches: 3,
                   icons: [
-                    FontAwesomeIcons.mars,
-                    FontAwesomeIcons.venus,
-                    FontAwesomeIcons.transgender
+                    FaIcon(FontAwesomeIcons.mars).icon,
+                    FaIcon(FontAwesomeIcons.venus).icon,
+                    FaIcon(FontAwesomeIcons.transgender).icon
                   ],
                   iconSize: 30.0,
                   borderWidth: 2.0,
@@ -163,9 +163,9 @@ class MyApp extends StatelessWidget {
                   inactiveFgColor: Colors.white,
                   totalSwitches: 3,
                   icons: [
-                    FontAwesomeIcons.facebook,
-                    FontAwesomeIcons.twitter,
-                    FontAwesomeIcons.instagram
+                    FaIcon(FontAwesomeIcons.facebook).icon,
+                    FaIcon(FontAwesomeIcons.twitter).icon,
+                    FaIcon(FontAwesomeIcons.instagram).icon
                   ],
                   iconSize: 30.0,
                   borderColor: [
@@ -209,8 +209,8 @@ class MyApp extends StatelessWidget {
                   inactiveFgColor: Colors.white,
                   totalSwitches: 2,
                   icons: [
-                    FontAwesomeIcons.lightbulb,
-                    FontAwesomeIcons.solidLightbulb,
+                    FaIcon(FontAwesomeIcons.lightbulb).icon,
+                    FaIcon(FontAwesomeIcons.solidLightbulb).icon,
                   ],
                   iconSize: 30.0,
                   activeBgColors: [
@@ -302,17 +302,17 @@ class MyApp extends StatelessWidget {
                   totalSwitches: 3,
                   customIcons: [
                     Icon(
-                      FontAwesomeIcons.ccVisa,
+                      FaIcon(FontAwesomeIcons.ccVisa).icon,
                       color: Color(0xff1a1f71),
                       size: 55.0,
                     ),
                     Icon(
-                      FontAwesomeIcons.ccMastercard,
+                      FaIcon(FontAwesomeIcons.ccMastercard).icon,
                       color: Color(0xffF79E1B),
                       size: 55.0,
                     ),
                     Icon(
-                      FontAwesomeIcons.ccAmex,
+                      FaIcon(FontAwesomeIcons.ccAmex).icon,
                       color: Color(0xff27AEE3),
                       size: 55.0,
                     )
@@ -438,17 +438,17 @@ class MyApp extends StatelessWidget {
                   minWidth: 80.0,
                   customIcons: [
                     Icon(
-                      FontAwesomeIcons.bitcoin,
+                      FontAwesomeIcons.bitcoin.data,
                       color: Color(0xFFF2A900),
                       size: 50.0,
                     ),
                     Icon(
-                      FontAwesomeIcons.ethereum,
+                      FontAwesomeIcons.ethereum.data,
                       color: Color(0xFF5ca6ce),
                       size: 50.0,
                     ),
                     Icon(
-                      FontAwesomeIcons.dollarSign,
+                      FontAwesomeIcons.dollarSign.data,
                       color: Colors.green.shade700,
                       size: 50.0,
                     )
@@ -506,7 +506,7 @@ class MyApp extends StatelessWidget {
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(
-                          FontAwesomeIcons.star,
+                          FontAwesomeIcons.star.data,
                         ),
                         const SizedBox(width: 10.0),
                         Column(
@@ -533,7 +533,7 @@ class MyApp extends StatelessWidget {
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(
-                          FontAwesomeIcons.solidStar,
+                          FontAwesomeIcons.solidStar.data,
                           color: Color(0xffC0C0C0),
                         ),
                         const SizedBox(width: 10.0),
@@ -561,7 +561,7 @@ class MyApp extends StatelessWidget {
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(
-                          FontAwesomeIcons.solidStar,
+                          FontAwesomeIcons.solidStar.data,
                           color: Color(0xffFFD700),
                         ),
                         const SizedBox(width: 10.0),

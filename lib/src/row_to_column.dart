@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A widget that displays its children in a row or column based on the value of isVertical (toggle switch type).
 class RowToColumn extends StatelessWidget {
@@ -25,18 +25,18 @@ class RowToColumn extends StatelessWidget {
     return ((isColumnToRow ?? false) ? isVertical : !isVertical)
         ? Row(
             mainAxisAlignment:
-                mainAxisAlignment ?? const Row().mainAxisAlignment,
-            mainAxisSize: mainAxisSize ?? const Row().mainAxisSize,
+                mainAxisAlignment ??MainAxisAlignment.start,
+            mainAxisSize: mainAxisSize ?? MainAxisSize.max,
             crossAxisAlignment:
-                crossAxisAlignment ?? const Row().crossAxisAlignment,
+                crossAxisAlignment ?? CrossAxisAlignment.center,
             children: children,
           )
         : Column(
             mainAxisAlignment:
-                mainAxisAlignment ?? const Column().mainAxisAlignment,
-            mainAxisSize: mainAxisSize ?? const Column().mainAxisSize,
+                mainAxisAlignment ?? MainAxisAlignment.start,
+            mainAxisSize: mainAxisSize ?? MainAxisSize.max,
             crossAxisAlignment:
-                crossAxisAlignment ?? const Column().crossAxisAlignment,
+                crossAxisAlignment ?? CrossAxisAlignment.center,
             children: children,
           );
   }
